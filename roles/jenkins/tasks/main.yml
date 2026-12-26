@@ -1,9 +1,9 @@
 - name: Create Multibranch pipeline Jobs
   ansible.builtin.include_tasks:
     file: mjob.yml
-  loop: "{{ mjobs }}"
+  loop: "{{ mjob }}"
 
 - name: Create Single branch pipeline Jobs
   ansible.builtin.include_tasks:
     file: sjob.yml
-  loop: "{{ sjobs }}"
+  loop: "{{ sjob }}"
