@@ -5,3 +5,37 @@ def info(message) {
 def warning(message) {
     echo "WARNING: ${message}"
 }
+
+def call() {
+    pipeline {
+        agent any
+
+        stages {
+            stage('Compile code') {
+                steps {
+                    echo 'Hello World'
+                    script {
+                        info 'Starting'
+                        warning 'Nothing to do!'
+                    }
+                }
+            }
+            stage('Code Quality') {
+                steps {
+                    echo 'Hello World'
+                }
+            }
+
+            stage('Code security') {
+                steps {
+                    echo 'Hello World'
+                }
+            }
+            stage('Deploy') {
+                steps {
+                    echo 'Hello World'
+                }
+            }
+        }
+    }
+}
